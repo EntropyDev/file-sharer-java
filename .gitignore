@@ -1,0 +1,81 @@
+############################
+# General
+############################
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+.idea/
+.vscode/
+*.iml
+
+############################
+# Java / Maven
+############################
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.properties
+
+# Eclipse / IntelliJ
+.classpath
+.project
+.settings/
+out/
+
+# Logs
+logs/
+*.log
+
+############################
+# Node / React / Next.js
+############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Next.js build output
+.next/
+out/
+
+# React build output
+build/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+############################
+# Package managers
+############################
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+############################
+# Testing
+############################
+coverage/
+jest-cache/
+
+############################
+# Misc
+############################
+*.tgz
+*.zip
+
+############################
+# OS files
+############################
+*.DS_Store
+*.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
